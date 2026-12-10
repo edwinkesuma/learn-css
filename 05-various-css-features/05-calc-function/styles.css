@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+}
+
+.container {
+  background: #000;
+  width: 1000px;
+  height: 200px;
+  display: flex;
+}
+
+.item {
+  height: 200px;
+  width: calc(500px - 100px);
+  background: coral;
+}
